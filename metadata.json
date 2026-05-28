@@ -1,0 +1,6 @@
+{
+  "name": "1McRiders",
+  "description": "Comprehensive Food Delivery App with dedicated Buyer and Seller views, an Admin panel, secure register, and real-time interactive rider step-by-step GPS simulation in Philippine Peso (₱).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
